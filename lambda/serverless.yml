@@ -1,0 +1,21 @@
+service: task-prioritization-lambda
+
+provider:
+  name: aws
+  runtime: nodejs18.x
+  region: us-east-1
+  environment:
+    ML_SERVICE_URL: ${env:ML_SERVICE_URL}
+
+functions:
+  prioritize:
+    handler: prioritize/index.handler
+    events:
+      - http:
+          path: prioritize
+          method: post
+          cors: true
+
+plugins:
+  - serverless-offline
+

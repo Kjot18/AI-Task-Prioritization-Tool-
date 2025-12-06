@@ -1,0 +1,89 @@
+.PriorityInsights {
+  position: sticky;
+  top: 20px;
+}
+
+.PriorityInsights h2 {
+  color: #333;
+  font-size: 1.5rem;
+  margin-bottom: 20px;
+}
+
+.insights-placeholder {
+  text-align: center;
+  padding: 40px;
+  color: #999;
+  background: #f8f9fa;
+  border-radius: 8px;
+}
+
+.insights-content {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.insight-section {
+  background: #f8f9fa;
+  padding: 15px;
+  border-radius: 8px;
+  border-left: 4px solid #667eea;
+}
+
+.insight-section h3 {
+  color: #333;
+  font-size: 1.1rem;
+  margin-bottom: 10px;
+}
+
+.insight-text {
+  color: #555;
+  line-height: 1.6;
+  margin: 0;
+}
+
+.factors-list,
+.recommendations-list,
+.risk-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.factors-list li,
+.recommendations-list li,
+.risk-list li {
+  padding: 8px 0;
+  padding-left: 20px;
+  position: relative;
+  color: #555;
+  line-height: 1.5;
+}
+
+.factors-list li::before {
+  content: "✓";
+  position: absolute;
+  left: 0;
+  color: #2ed573;
+  font-weight: bold;
+}
+
+.recommendations-list li::before {
+  content: "→";
+  position: absolute;
+  left: 0;
+  color: #667eea;
+  font-weight: bold;
+}
+
+.risk-list li::before {
+  content: "⚠";
+  position: absolute;
+  left: 0;
+  color: #ff4757;
+}
+
+.insight-section.risk-factors {
+  border-left-color: #ff4757;
+}
+
